@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MustPick.tv | Would you rather? Red or blue</title>
+<meta name="description" content="MustPick.tv makes 15-second would you rather cartoons. Two bad options, one red and one blue, and you have to pick. Watch on YouTube, Instagram and TikTok.">
+<link rel="canonical" href="https://mustpick.tv/">
+<meta name="theme-color" content="#C81348">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MustPick.tv">
+<meta property="og:url" content="https://mustpick.tv/">
+<meta property="og:title" content="MustPick.tv | Would you rather? Red or blue">
+<meta property="og:description" content="15-second would you rather cartoons. Two bad options. You have to pick one.">
+<meta property="og:image" content="https://mustpick.tv/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mustpick.tv/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mustpick.tv/#org",
+      "name": "MustPick.tv",
+      "alternateName": ["Must Pick TV", "MustPick"],
+      "url": "https://mustpick.tv/",
+      "logo": "https://mustpick.tv/assets/logo.webp",
+      "description": "MustPick.tv makes 15-second would you rather cartoons. Each short shows two bad options, one red and one blue, and asks the viewer to pick.",
+      "sameAs": [
+        "https://www.youtube.com/@mustpicktv",
+        "https://www.instagram.com/mustpicktv/",
+        "https://www.tiktok.com/@mustpick.tv"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mustpick.tv/#site",
+      "url": "https://mustpick.tv/",
+      "name": "MustPick.tv",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://mustpick.tv/#org" }
+    }
+  ]
+}
+</script>
+<style>
+:root{--red:#C81348;--blue:#243F5D;--yellow:#FFD23F;--ink:#12141C;--paper:#fff;--cut:8vw;
+  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--display);overflow-x:hidden}
+.half{position:fixed;top:0;bottom:0;width:calc(50% + var(--cut))}
+.half::before{content:"";position:absolute;inset:0;
+  background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.07) 0 6deg,transparent 6deg 12deg)}
+.half.red{left:0;background:var(--red);clip-path:polygon(0 0,100% 0,calc(100% - var(--cut)*2) 100%,0 100%)}
+.half.blue{right:0;background:var(--blue);clip-path:polygon(calc(var(--cut)*2) 0,100% 0,100% 100%,0 100%)}
+main{position:relative;min-height:100%;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:clamp(18px,3.4vh,34px);padding:32px 20px;text-align:center}
+.logo{width:clamp(120px,22vh,190px);height:auto;border-radius:22%;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg)}
+h1{margin:0;font-weight:800;text-transform:uppercase;line-height:1;font-size:clamp(1.5rem,6.6vw,5rem);white-space:nowrap;
+  padding:.2em .5em .25em;background:linear-gradient(100deg,var(--red) 0 50%,var(--blue) 50% 100%);
+  border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);transform:rotate(-2deg)}
+.q{margin:0;font-weight:800;text-transform:uppercase;line-height:1;font-size:clamp(1.75rem,5.4vw,3rem);text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.tag{display:inline-block;margin-left:.35em;background:var(--yellow);color:var(--ink);padding:.12em .4em .16em;border:3px solid var(--ink);transform:rotate(3deg);text-shadow:none}
+ul{list-style:none;margin:clamp(6px,2vh,18px) 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,3vw,28px)}
+a{display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--paper);text-decoration:none;font-weight:600;font-size:1.25rem;line-height:1;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+a span{display:grid;place-items:center;width:clamp(72px,18vw,92px);aspect-ratio:1;border-radius:50%;background:var(--paper);color:var(--ink);
+  border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:transform .15s,background .15s}
+a svg{width:48%;height:48%}
+a:hover span,a:focus-visible span{background:var(--yellow);transform:translate(-2px,-2px)}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:6px}
+.site{margin:clamp(4px,1.5vh,14px) 0 0;font-weight:800;font-size:clamp(1.375rem,3.4vw,1.875rem);line-height:1;letter-spacing:.01em;background:var(--ink);padding:.28em .6em .34em;transform:rotate(-2deg);box-shadow:5px 5px 0 rgba(0,0,0,.3)}
+.site b{color:var(--yellow);font-weight:800}
+@media (prefers-reduced-motion:no-preference){
+  .half.red{animation:inL .6s cubic-bezier(.2,.8,.2,1) both}
+  .half.blue{animation:inR .6s cubic-bezier(.2,.8,.2,1) both}
+  main>*{animation:pop .45s cubic-bezier(.3,1.5,.5,1) .4s both}
+  @keyframes inL{from{transform:translateX(-100%)}}
+  @keyframes inR{from{transform:translateX(100%)}}
+  @keyframes pop{from{opacity:0;scale:.8}}
+}
+</style>
+</head>
+<body>
+<div class="half red" aria-hidden="true"></div>
+<div class="half blue" aria-hidden="true"></div>
+<main>
+  <img class="logo" src="assets/logo.webp" width="190" height="190" alt="MustPick.tv">
+  <h1>Would you rather…</h1>
+  <p class="q">Red or blue? <span class="tag">Pick one!</span></p>
+  <ul>
+    <li><a href="https://www.youtube.com/@mustpicktv" rel="me noopener" target="_blank">
+      <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l13-7.5a1 1 0 0 0 0-1.72l-13-7.5A1 1 0 0 0 7 4.5z"/></svg></span>YouTube</a></li>
+    <li><a href="https://www.instagram.com/mustpicktv/" rel="me noopener" target="_blank">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7H7l1.6-2.5h6.8L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.500 1.500 0 0 1-1.500 1.500h-15A1.500 1.500 0 0 1 3 17.500z"/><circle cx="12" cy="13" r="3.6"/></svg></span>Instagram</a></li>
+    <li><a href="https://www.tiktok.com/@mustpick.tv" rel="me noopener" target="_blank">
+      <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3h9v4.200l-6 1.300V17.500a4 4 0 1 1-3-3.870z"/></svg></span>TikTok</a></li>
+  </ul>
+  <p class="site">www.MustPick<b>.tv</b></p>
+</main>
+</body>
+</html>
